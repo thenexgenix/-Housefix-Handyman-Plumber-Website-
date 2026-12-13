@@ -1,0 +1,51 @@
+.topbar {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 36px;
+}
+
+.topbar-contact {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.topbar-contact a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s;
+}
+
+.topbar-contact a:hover {
+  color: var(--color-primary);
+}
+
+.topbar-social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .topbar-contact {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .topbar {
+    display: none;
+  }
+}

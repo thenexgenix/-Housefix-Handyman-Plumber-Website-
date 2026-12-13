@@ -1,0 +1,81 @@
+.ceo {
+  padding: 65px 0 110px;
+  background: #fbfcfd;
+}
+
+.ceo-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 83px;
+}
+
+.ceo-img {
+  width: 300px;
+  flex-shrink: 0;
+}
+
+.ceo-quote-icon {
+  width: 76px;
+}
+
+.ceo-quote {
+  margin-top: 32px;
+  font-family: var(--font-heading);
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-semibold);
+  line-height: 48px;
+  color: var(--color-navy);
+}
+
+.ceo-name {
+  margin-top: 40px;
+  font-size: 28px;
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+}
+
+.ceo-role {
+  margin-top: 8px;
+  font-size: var(--fs-md);
+  color: var(--color-primary);
+}
+
+.ceo-signature {
+  width: 320px;
+  margin-top: 90px;
+}
+
+@media (max-width: 1024px) {
+  .ceo-inner {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .ceo-signature {
+    margin-top: 48px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ceo {
+    padding: 60px 0 70px;
+  }
+
+  .ceo-img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .ceo-quote {
+    font-size: var(--fs-lg);
+    line-height: 32px;
+  }
+
+  .ceo-name {
+    font-size: var(--fs-lg);
+  }
+
+  .ceo-signature {
+    width: 220px;
+  }
+}

@@ -1,0 +1,149 @@
+.hero {
+  display: flex;
+  align-items: stretch;
+  min-height: 730px;
+  overflow: hidden;
+  color: var(--color-white);
+  background: var(--color-primary) url('../../assets/home/hero-bg.jpg') center / cover no-repeat;
+}
+
+/* Full-height container: the text is centred inside it and the plumber
+   is anchored to its bottom-right corner, like the Figma 1280px frame. */
+.hero-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+}
+
+/* Figma: 504 x 730 image box, right edge on the container edge.
+   The box has the image's own aspect ratio, so contain never crops it. */
+.hero-person {
+  position: absolute;
+  right: var(--container-padding);
+  bottom: 0;
+  width: auto;
+  max-width: none;
+  height: 730px;
+  aspect-ratio: 1008 / 1460;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
+.hero h1 {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-bold);
+  line-height: 58px;
+}
+
+.hero p {
+  margin-top: 32px;
+  font-size: var(--fs-md);
+  line-height: 23px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.hero-btn {
+  padding: 18px 40px;
+  font-size: var(--fs-md);
+}
+
+/* Between the tablet and the 1280px design the plumber shrinks a little
+   and the text column narrows so they never overlap. */
+@media (max-width: 1240px) and (min-width: 1025px) {
+  .hero-person {
+    height: min(730px, 58vw);
+  }
+
+  .hero-content {
+    max-width: calc(100vw - 600px);
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 1129px;
+    padding-top: 90px;
+    text-align: center;
+  }
+
+  .hero-inner {
+    align-items: flex-start;
+  }
+
+  /* Figma tablet: plumber centred at the bottom, 730px tall */
+  .hero-person {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: var(--fs-2xl);
+    line-height: 48px;
+  }
+
+  .hero p {
+    margin-top: 24px;
+    font-size: var(--fs-base);
+    line-height: 20px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    margin-top: 32px;
+  }
+
+  .hero-btn {
+    padding: 18px 28px;
+    font-size: var(--fs-base);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 0;
+    aspect-ratio: 320 / 877;
+    padding-top: 40px;
+  }
+
+  /* Figma mobile: 290 x 407 plumber box at the bottom of an 877px hero */
+  .hero-person {
+    height: 48.6%; /* 407 / (877 - 40px top padding) */
+  }
+
+  .hero h1 {
+    font-size: var(--fs-xl);
+    line-height: 40px;
+  }
+
+  .hero p {
+    margin-top: 16px;
+    font-size: var(--fs-sm);
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+  }
+}

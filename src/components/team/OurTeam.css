@@ -1,0 +1,33 @@
+.our-team {
+  padding: 120px 0 100px;
+}
+
+.our-team .section-title {
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.our-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 16px;
+  margin-top: 60px;
+}
+
+@media (max-width: 1024px) {
+  .our-team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .our-team {
+    padding: 70px 0;
+  }
+
+  .our-team-grid {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+}

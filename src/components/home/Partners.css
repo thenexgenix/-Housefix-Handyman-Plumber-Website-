@@ -1,0 +1,45 @@
+.partners {
+  padding: 160px 0 100px;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 33px;
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 180px;
+}
+
+.partner-logo img {
+  max-width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .partners {
+    padding: 100px 0 60px;
+  }
+
+  .partner-logo {
+    height: 140px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 767px) {
+  .partners {
+    padding: 60px 0 40px;
+  }
+
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .partner-logo {
+    height: 100px;
+  }
+}

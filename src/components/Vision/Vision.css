@@ -1,0 +1,115 @@
+.vision {
+  position: relative;
+  padding: 105px 0 100px;
+  background-size: cover;
+  background-position: center;
+}
+
+.vision::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 14, 36, 0.45);
+}
+
+.vision-inner {
+  position: relative;
+  text-align: center;
+}
+
+.vision-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  font-family: var(--font-heading);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-medium);
+  color: var(--color-white);
+}
+
+.vision-title {
+  max-width: 730px;
+  margin: 24px auto 0;
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-bold);
+  color: var(--color-white);
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 70px;
+  text-align: left;
+}
+
+.vision-card {
+  min-height: 235px;
+  padding: 40px 24px;
+  background: var(--color-white);
+  border-bottom: 4px solid transparent;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.vision-icon {
+  width: 36px;
+  height: 36px;
+  transition: filter 0.3s;
+}
+
+.vision-card-title {
+  margin-top: 24px;
+  font-size: 20px;
+  font-weight: var(--fw-semibold);
+  color: var(--color-primary);
+}
+
+.vision-card-text {
+  margin-top: 16px;
+  font-size: var(--fs-sm);
+  line-height: 18px;
+  color: var(--color-navy);
+}
+
+.vision-card:hover {
+  background: var(--color-primary);
+  border-color: var(--color-white);
+}
+
+.vision-card:hover .vision-icon {
+  filter: brightness(0) invert(1);
+}
+
+.vision-card:hover .vision-card-title,
+.vision-card:hover .vision-card-text {
+  color: var(--color-white);
+}
+
+@media (max-width: 1024px) {
+  .vision-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .vision {
+    padding: 70px 0;
+  }
+
+  .vision-label {
+    font-size: var(--fs-base);
+  }
+
+  .vision-title {
+    font-size: var(--fs-xl);
+  }
+
+  .vision-grid {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+
+  .vision-card {
+    min-height: 0;
+  }
+}
